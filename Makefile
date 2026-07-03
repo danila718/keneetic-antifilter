@@ -25,6 +25,9 @@ gen-facebook:
 gen-chatgpt:
 	bin/antifilter cidr/chatgpt_cidr4.txt routes/chatgpt-ipv4.bat
 
+gen-openai:
+	bin/antifilter cidr/openai-cidr-all.txt routes/openai-ipv4.bat
+
 # make build gen-medium
 gen-medium:
 	bin/antifilter cidr/medium_cidr4.txt routes/medium-ipv4.bat
